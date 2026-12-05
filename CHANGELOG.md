@@ -2,6 +2,8 @@
 
 ## Não publicado
 
+## 0.6.1
+
 - Liga cada skill de `skills/` em `.agents/skills/` e `.claude/skills/` por links relativos e torna o `CLAUDE.md` um link para o `AGENTS.md`, para que o repositório funcione no Claude Code, no Codex e no Antigravity (`agy`).
 - O comando `npx skills add` do README inclui `-a antigravity-cli` e a tabela cita o Antigravity entre os agentes das skills.
 

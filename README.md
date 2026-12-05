@@ -163,7 +163,7 @@ O livro mora no seu repositório. O Ebookfy grava apenas os arquivos gerados na 
 
 ## Documentação
 
-- [Manual](https://github.com/promovaweb/ebookfy/blob/main/manual/capitulos/01-primeira-edicao/CHAPTER.md), também em [PDF](https://github.com/promovaweb/ebookfy/blob/main/manual/ebook/manual-ebookfy-v0.6.0.pdf), [EPUB](https://github.com/promovaweb/ebookfy/blob/main/manual/ebook/manual-ebookfy-v0.6.0.epub) e [MOBI](https://github.com/promovaweb/ebookfy/blob/main/manual/ebook/manual-ebookfy-v0.6.0.mobi).
+- [Manual](https://github.com/promovaweb/ebookfy/blob/main/manual/capitulos/01-primeira-edicao/CHAPTER.md), também em [PDF](https://github.com/promovaweb/ebookfy/blob/main/manual/ebook/manual-ebookfy-v0.6.1.pdf), [EPUB](https://github.com/promovaweb/ebookfy/blob/main/manual/ebook/manual-ebookfy-v0.6.1.epub) e [MOBI](https://github.com/promovaweb/ebookfy/blob/main/manual/ebook/manual-ebookfy-v0.6.1.mobi).
 - [Referência do CLI, da configuração e do MCP](https://github.com/promovaweb/ebookfy/blob/main/docs/README.md).
 - Ajuda embutida: `ebookfy --help` e `ebookfy --skill`.
 
