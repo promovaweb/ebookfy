@@ -40,7 +40,7 @@ O Ebookfy organiza um livro em pastas, uma por capítulo, e gera PDF, EPUB e MOB
 | CLI | `ebookfy init`, `info`, `build` e `doctor`, com saída em texto ou `--json` |
 | TUI | `ebookfy` sem argumentos abre a ficha, o sumário, os arquivos gerados e o guia |
 | MCP | `ebookfy mcp` deixa agentes consultarem a ficha e o diagnóstico |
-| Skills | `ebookfy-01-organizar` a `ebookfy-15-migrar`, para Claude Code, Codex e OpenCode |
+| Skills | `ebookfy-01-organizar` a `ebookfy-15-migrar`, para Claude Code, Codex, Antigravity e OpenCode |
 
 Para ver o resultado antes de instalar, abra o livro de exemplo compilado pelo Ebookfy: [PDF](https://github.com/promovaweb/ebookfy/blob/main/ebook/primeiro-ebook-v0.1.0.pdf), [EPUB](https://github.com/promovaweb/ebookfy/blob/main/ebook/primeiro-ebook-v0.1.0.epub) ou [MOBI](https://github.com/promovaweb/ebookfy/blob/main/ebook/primeiro-ebook-v0.1.0.mobi). **Meu primeiro ebook** é um guia curto, em sete capítulos, que usa no próprio texto cada recurso que explica: capa, sumário, prefácio, figuras com legenda, tabelas, código com realce, notas de rodapé, links entre capítulos, créditos e autoria.
 
@@ -108,7 +108,7 @@ Antes de converter, o `build` confere a ficha e as imagens. Um erro no `ebook.to
 As skills numeradas cobrem o livro da organização à distribuição. Cada uma traz quando usar, o procedimento, as regras do compilador que afetam a etapa, os problemas frequentes, uma checklist e modelos preenchidos. O starter kit já vem com elas. Para instalar em outro projeto, use o CLI [skills](https://github.com/vercel-labs/skills):
 
 ```bash
-npx skills add promovaweb/ebookfy -a universal -a claude-code -a codex -a opencode -y
+npx skills add promovaweb/ebookfy -a universal -a claude-code -a codex -a antigravity-cli -a opencode -y
 ```
 
 Comece pela `ebookfy-01-organizar`. Para trazer um livro de outra ferramenta, use a `ebookfy-15-migrar`.

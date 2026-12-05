@@ -1,5 +1,10 @@
 # Changelog
 
+## Não publicado
+
+- Liga cada skill de `skills/` em `.agents/skills/` e `.claude/skills/` por links relativos e torna o `CLAUDE.md` um link para o `AGENTS.md`, para que o repositório funcione no Claude Code, no Codex e no Antigravity (`agy`).
+- O comando `npx skills add` do README inclui `-a antigravity-cli` e a tabela cita o Antigravity entre os agentes das skills.
+
 ## 0.6.0
 
 - O repositório passa a ser público, sob a GNU AGPL 3.0 (`AGPL-3.0-only`), com `LICENSE` também no pacote npm. Versões anteriores continuam sob a licença com que saíram. O README segue o padrão dos projetos open source da Promovaweb, com links absolutos para a página do npm.
