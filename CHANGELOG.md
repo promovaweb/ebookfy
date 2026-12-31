@@ -2,6 +2,11 @@
 
 ## Não publicado
 
+## 0.6.2
+
+- O README ganha a seção "Apoio", com as empresas que apoiam a Promovaweb:
+  StayCloud e Orkesio.
+
 ## 0.6.1
 
 - Liga cada skill de `skills/` em `.agents/skills/` e `.claude/skills/` por links relativos e torna o `CLAUDE.md` um link para o `AGENTS.md`, para que o repositório funcione no Claude Code, no Codex e no Antigravity (`agy`).
