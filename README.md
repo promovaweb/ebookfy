@@ -212,6 +212,18 @@ O livro mora no seu repositório. O Ebookfy grava apenas os arquivos gerados na 
 - **Bugs e pedidos:** abra uma [issue](https://github.com/promovaweb/ebookfy/issues) com a versão, o sistema operacional e o passo a passo para reproduzir.
 - **Novidades:** acompanhe o [CHANGELOG](https://github.com/promovaweb/ebookfy/blob/main/CHANGELOG.md) e as [releases](https://github.com/promovaweb/ebookfy/releases).
 
+<!-- colaboracao:inicio -->
+## Colabore
+
+Não recebemos pull requests neste repositório. Se você encontrou um erro, teve uma ideia ou quer propor uma melhoria, copie a frase abaixo e cole no seu agente de IA para abrir uma issue:
+
+```text
+Leia https://raw.githubusercontent.com/promovaweb/ebookfy/main/CONTRIBUTING.md e abra para mim uma issue no repositório promovaweb/ebookfy. O que eu quero contar: <escreva aqui o erro, a ideia ou a melhoria, do seu jeito>
+```
+
+Prefere escrever direto pelo navegador? [Abra uma issue no GitHub](https://github.com/promovaweb/ebookfy/issues/new/choose).
+<!-- colaboracao:fim -->
+
 ## Contribuir
 
 Leia o [guia de contribuição](https://github.com/promovaweb/ebookfy/blob/main/CONTRIBUTING.md) para preparar o ambiente, validar e manter as skills, o manual e o livro de exemplo.
